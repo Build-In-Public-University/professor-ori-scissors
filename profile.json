@@ -1,0 +1,35 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "scissors",
+  "slug": "scissors",
+  "repo": "professor-ori-scissors",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 33,
+  "active_days": 6,
+  "first_seen": "2025-09-16T01:30:34.766000+00:00",
+  "last_seen": "2025-10-06T18:01:44.024000+00:00",
+  "top_channels": [
+    {
+      "channel": "✂️scissors-log",
+      "messages": 32
+    },
+    {
+      "channel": "general",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "sasenchal",
+      "count": 6
+    },
+    {
+      "handle": "unknown_user_f8fa37fba5",
+      "count": 1
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/scissors?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.533346+00:00"
+}
